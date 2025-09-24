@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Nikhil Kumar Choudhary<br>💡 Passionate about turning raw data into actionable insights<br><br>🔎 What I do<br><br>Data Analysis & Visualization 📊 (Power BI, Excel, Tableau)<br><br>SQL Development for relational databases<br><br>Python for data wrangling, statistics & machine learning basics<br><br>Building interactive dashboards for business decision-making<br><br>⚡ What you’ll find here<br><br>End-to-end data analytics projects<br><br>Power BI dashboards with real-world datasets<br><br>SQL queries & scripts for analysis
+Hi, I’m Nikhil Choudhary<br>💡 Passionate about turning raw data into actionable insights<br><br>🔎 What I do<br><br>Data Analysis & Visualization 📊 (Power BI, Excel, Tableau)<br><br>SQL Development for relational databases<br><br>Python for data wrangling, statistics & machine learning basics<br><br>Building interactive dashboards for business decision-making<br><br>⚡ What you’ll find here<br><br>End-to-end data analytics projects<br><br>Power BI dashboards with real-world datasets<br><br>SQL queries & scripts for analysis
 
 
 # 💻 Tech Stack:
